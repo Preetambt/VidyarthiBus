@@ -1,0 +1,107 @@
+{
+  "routes": {
+    "route_1a": {
+      "id": "route_1a",
+      "name": "Kengeri Loop",
+      "number": "1A",
+      "stops": [
+        "College Main Gate",
+        "Kengeri Main Road",
+        "Deepanjali Nagar",
+        "Rajarajeshwari Nagar",
+        "Jnanabharathi",
+        "Vijayanagar",
+        "City Railway Station"
+      ],
+      "geofence": {
+        "coordinates": [
+          { "lat": 12.9081, "lng": 77.4977 },
+          { "lat": 12.9121, "lng": 77.5001 },
+          { "lat": 12.9201, "lng": 77.5145 },
+          { "lat": 12.9312, "lng": 77.5289 },
+          { "lat": 12.9456, "lng": 77.5412 },
+          { "lat": 12.9582, "lng": 77.5556 }
+        ],
+        "bufferRadius": 500
+      },
+      "currentStatus": {
+        "crowdLevel": 0,
+        "status": "EMPTY",
+        "lastUpdated": 0,
+        "activeReports": 0
+      }
+    },
+    "route_7b": {
+      "id": "route_7b",
+      "name": "Tumkur Highway",
+      "number": "7B",
+      "stops": [
+        "College Main Gate",
+        "Yeshwantpur",
+        "Jalahalli",
+        "Hesaraghatta Road",
+        "Tumkur Road Junction"
+      ],
+      "geofence": {
+        "coordinates": [
+          { "lat": 12.9081, "lng": 77.4977 },
+          { "lat": 12.9801, "lng": 77.5456 },
+          { "lat": 13.0201, "lng": 77.5889 }
+        ],
+        "bufferRadius": 500
+      },
+      "currentStatus": {
+        "crowdLevel": 0,
+        "status": "EMPTY",
+        "lastUpdated": 0,
+        "activeReports": 0
+      }
+    },
+    "route_12": {
+      "id": "route_12",
+      "name": "Mysore Road",
+      "number": "12",
+      "stops": [
+        "College Main Gate",
+        "Nayandahalli",
+        "Mysore Road Metro",
+        "Bidadi",
+        "Ramanagara"
+      ],
+      "geofence": {
+        "coordinates": [
+          { "lat": 12.9081, "lng": 77.4977 },
+          { "lat": 12.9352, "lng": 77.5215 },
+          { "lat": 12.9493, "lng": 77.5294 }
+        ],
+        "bufferRadius": 500
+      },
+      "currentStatus": {
+        "crowdLevel": 0,
+        "status": "EMPTY",
+        "lastUpdated": 0,
+        "activeReports": 0
+      }
+    }
+  },
+  "alternative_transport": {
+    "route_7b": {
+      "auto_001": {
+        "id": "auto_001",
+        "name": "Ravi Auto Services",
+        "phone": "+919876543210",
+        "rating": 4.2,
+        "verified": true,
+        "route": "Tumkur Highway"
+      },
+      "auto_002": {
+        "id": "auto_002",
+        "name": "Kumar Shared Taxi",
+        "phone": "+919876543211",
+        "rating": 4.5,
+        "verified": true,
+        "route": "Tumkur Highway"
+      }
+    }
+  }
+}

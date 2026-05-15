@@ -1,0 +1,26 @@
+{
+  "rules": {
+    ".read": "auth != null",
+    "routes": {
+      "$routeId": {
+        ".read": "auth != null",
+        ".write": false,
+        "currentStatus": {
+          ".write": "auth != null && newData.child('lastUpdated').val() <= now + 10000 && newData.child('lastUpdated').val() >= now - 60000",
+          ".validate": "newData.hasChildren(['crowdLevel', 'status', 'lastUpdated', 'activeReports']) && newData.child('crowdLevel').isNumber() && newData.child('crowdLevel').val() >= 0 && newData.child('crowdLevel').val() <= 100 && newData.child('status').isString() && newData.child('status').val().matches(/^(EMPTY|SEATED|STANDING|FULL)$/)"
+        }
+      }
+    },
+    "reports": {
+      "$reportId": {
+        ".read": "auth != null",
+        ".write": "auth != null && !data.exists() && newData.child('timestamp').val() <= now + 10000 && newData.child('timestamp').val() >= now - 60000",
+        ".validate": "newData.hasChildren(['id', 'routeId', 'status', 'crowdLevel', 'timestamp']) && newData.child('status').val().matches(/^(EMPTY|SEATED|STANDING|FULL)$/)"
+      }
+    },
+    "alternative_transport": {
+      ".read": "auth != null",
+      ".write": false
+    }
+  }
+}

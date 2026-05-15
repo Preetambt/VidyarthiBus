@@ -1,0 +1,4 @@
+-keep class com.vidyarthi.bus.data.** { *; }
+-keep class com.google.firebase.** { *; }
+-keep class com.google.android.gms.** { *; }
+-dontwarn okhttp3.**

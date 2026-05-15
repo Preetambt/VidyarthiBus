@@ -1,0 +1,13 @@
+<resources>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#FF9800</color>
+    <color name="green_empty">#4CAF50</color>
+    <color name="yellow_seated">#FFC107</color>
+    <color name="orange_standing">#FF9800</color>
+    <color name="red_full">#F44336</color>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+</resources>
